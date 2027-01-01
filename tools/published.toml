@@ -52,3 +52,6 @@ schema_version = 1
 # Marque will use IC-GENC for country / sub-division codegen.
 "IC-GENC" = { since = "20230609.0.0" }
 
+# Marque uses USAgency for the U.S. agency acronyms that an access record
+# may name as the holder's organization.
+"USAgency" = { since = "20230609.0.0" }
