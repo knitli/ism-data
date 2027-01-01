@@ -52,3 +52,5 @@ schema_version = 1
 # Marque will use IC-GENC for country / sub-division codegen.
 "IC-GENC" = { since = "20230609.0.0" }
 
+# USAgency for ACL evaluation
+"USAGENCY" = { since = "20230609.0.0" }
