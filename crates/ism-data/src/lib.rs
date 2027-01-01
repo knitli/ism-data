@@ -198,6 +198,7 @@ pub const PUBLISHED_PACKAGES: &[&str] = &[
     "IC-GENC",
     "ISM",
     "ISMCAT",
+    "USAgency",
 ];
 // ----- END GENERATED: PUBLISHED_PACKAGES -----
 
